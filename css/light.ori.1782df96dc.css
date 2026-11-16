@@ -30,14 +30,9 @@
 
   --max-width: 1200px;
   --font-body: Roboto, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
-
-  /* Largura fixa da coluna lateral (TOC/nav) em telas largas — usada em
-     §6 e desligada em §14 (abaixo de --breakpoint-tablet ela empilha em
-     vez de ficar ao lado do conteúdo). */
+  
   --sidebar-width: 230px;
 
-  /* Únicos breakpoints do arquivo — todo `@media` referencia um destes
-     dois, em vez de valores soltos espalhados pelo arquivo. */
   --breakpoint-tablet: 48rem;
   /* 768px — mesmo valor já usado pelas colunas ODT */
   --breakpoint-phone: 30rem;

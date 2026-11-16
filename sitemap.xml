@@ -1,386 +1,469 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>http://localhost:8000/pages/about/</loc>
+    <loc>https://www.titulomutante.com.br/pages/about/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/arquetipos/</loc>
+    <loc>https://www.titulomutante.com.br/pages/arquetipos/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/aspectos/</loc>
+    <loc>https://www.titulomutante.com.br/pages/aspectos/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/basico/</loc>
+    <loc>https://www.titulomutante.com.br/pages/basico/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/criacao-personagem/</loc>
+    <loc>https://www.titulomutante.com.br/pages/criacao-personagem/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/fraquezas/</loc>
+    <loc>https://www.titulomutante.com.br/pages/fraquezas/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/habilidades/</loc>
+    <loc>https://www.titulomutante.com.br/pages/habilidades/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/introducao/</loc>
+    <loc>https://www.titulomutante.com.br/pages/introducao/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/mono-basico/</loc>
+    <loc>https://www.titulomutante.com.br/pages/mono-basico/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/mono-introducao/</loc>
+    <loc>https://www.titulomutante.com.br/pages/mono-introducao/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/motivacoes/</loc>
+    <loc>https://www.titulomutante.com.br/pages/motivacoes/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/passados/</loc>
+    <loc>https://www.titulomutante.com.br/pages/passados/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/projects/</loc>
+    <loc>https://www.titulomutante.com.br/pages/projects/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-05-12-baccarat/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-05-12-baccarat/</loc>
     <lastmod>2020-05-12</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-06-28-rpg-impressoes/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-06-28-rpg-impressoes/</loc>
     <lastmod>2020-06-28</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-06-30-rpg-motivacao-e-principios/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-06-30-rpg-motivacao-e-principios/</loc>
     <lastmod>2020-06-30</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-07-08-rpg-caracteristicas-de-personagem/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-07-08-rpg-caracteristicas-de-personagem/</loc>
     <lastmod>2020-07-08</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-07-21-rpg-habilidades-adquiridas/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-07-21-rpg-habilidades-adquiridas/</loc>
     <lastmod>2020-07-21</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-07-22-voce-nao-viu-nada/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-07-22-voce-nao-viu-nada/</loc>
     <lastmod>2020-07-22</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-11-05-querida-julia/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-11-05-querida-julia/</loc>
     <lastmod>2020-11-05</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-11-12-bar-de-finados/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-11-12-bar-de-finados/</loc>
     <lastmod>2020-11-12</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-11-13-rpg-ferramentas/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-11-13-rpg-ferramentas/</loc>
     <lastmod>2020-11-13</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-11-18-amor-e-picara/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-11-18-amor-e-picara/</loc>
     <lastmod>2020-11-18</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-11-25-o-ceifeito/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-11-25-o-ceifeito/</loc>
     <lastmod>2020-11-25</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-02-ovo-de-avestruz/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-02-ovo-de-avestruz/</loc>
     <lastmod>2020-12-02</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-11-rpg-resolucao-de-conflito/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-11-rpg-resolucao-de-conflito/</loc>
     <lastmod>2021-02-11</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-13-osvaldo/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-13-osvaldo/</loc>
     <lastmod>2020-12-13</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-18-cramunhao/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-18-cramunhao/</loc>
     <lastmod>2020-12-18</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-24-espirais/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-24-espirais/</loc>
     <lastmod>2020-12-24</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2020-12-30-eles-passarao-eu-passarinho/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2020-12-30-eles-passarao-eu-passarinho/</loc>
     <lastmod>2020-12-30</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-01-09-eu-sou-nao-sou/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-01-09-eu-sou-nao-sou/</loc>
     <lastmod>2021-01-09</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-01-17-perfeicao/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-01-17-perfeicao/</loc>
     <lastmod>2021-01-17</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-02-01-a-barganha/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-02-01-a-barganha/</loc>
     <lastmod>2021-02-01</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-03-16-metropole-sul/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-02-17-rpg-rolagens/</loc>
+    <lastmod>2021-02-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2021-03-16-metropole-sul/</loc>
     <lastmod>2021-03-16</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-03-24-o-gato/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-03-24-o-gato/</loc>
     <lastmod>2021-03-24</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-04-01-a-loja/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-04-01-a-loja/</loc>
     <lastmod>2021-04-01</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-07-10-ferugem/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-07-10-ferugem/</loc>
     <lastmod>2021-07-10</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-10-11-oficialmente-um-tamandua/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-10-11-oficialmente-um-tamandua/</loc>
     <lastmod>2021-10-11</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-10-21-numeros/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-10-21-numeros/</loc>
     <lastmod>2021-10-21</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-10-23-infalivel/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-10-23-infalivel/</loc>
     <lastmod>2021-10-23</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-11-07-empachado/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-11-07-empachado/</loc>
     <lastmod>2021-11-07</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-11-22-onde-ninguem-jamais-esteve/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-11-22-onde-ninguem-jamais-esteve/</loc>
     <lastmod>2021-11-22</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-11-23-consumido/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-11-23-consumido/</loc>
     <lastmod>2021-11-23</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-12-28-j-de-gemido/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-12-28-j-de-gemido/</loc>
     <lastmod>2021-12-28</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2021-12-29-principezinho/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2021-12-29-principezinho/</loc>
     <lastmod>2021-12-29</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-01-14-inveja-dos-contemporanios-mata/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-01-14-inveja-dos-contemporanios-mata/</loc>
     <lastmod>2022-01-14</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-01-24-dezessete-graus/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-01-24-dezessete-graus/</loc>
     <lastmod>2022-01-24</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-03-08-a-fada-do-bigodao/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-03-08-a-fada-do-bigodao/</loc>
     <lastmod>2022-03-08</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-03-09-lamurias/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-03-09-lamurias/</loc>
     <lastmod>2022-03-09</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-03-11-conquistas/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-03-11-conquistas/</loc>
     <lastmod>2022-03-11</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-03-16-para-se-amar-e-preciso-amar-os-outros/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-03-16-para-se-amar-e-preciso-amar-os-outros/</loc>
     <lastmod>2022-03-16</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-04-04-tenho-tempo-ate-demais/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-04-04-tenho-tempo-ate-demais/</loc>
     <lastmod>2022-04-04</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-04-27-o-neto-carasco/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-04-27-o-neto-carasco/</loc>
     <lastmod>2022-04-27</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-08-10-minha-praga-biblica-particular/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-05-10-rpg-variantes-de-rolagem/</loc>
+    <lastmod>2022-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2022-08-10-minha-praga-biblica-particular/</loc>
     <lastmod>2022-08-10</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2022-11-21-ate-no-podio-da-derrota-cheguei-em-segundo/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2022-08-26-instalando-token-safran-morpho-fedora/</loc>
+    <lastmod>2022-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2022-11-21-ate-no-podio-da-derrota-cheguei-em-segundo/</loc>
     <lastmod>2022-11-21</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2023-03-20-biotetrico/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2023-03-20-biotetrico/</loc>
     <lastmod>2023-03-20</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2023-04-23-o-homem-que-roubava-titulos/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2023-04-23-o-homem-que-roubava-titulos/</loc>
     <lastmod>2023-04-23</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2023-06-11-o-de-todo-dia/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2023-06-11-o-de-todo-dia/</loc>
     <lastmod>2023-06-11</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2024-02-09-post-inaugural/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2024-02-09-post-inaugural/</loc>
     <lastmod>2024-02-09</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2025-09-14-mata-virgem/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2024-02-11-adicionando-comentarios-ao-jekyll/</loc>
+    <lastmod>2024-02-11</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2025-09-14-mata-virgem/</loc>
     <lastmod>2025-09-14</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2025-09-26-o-zero-impera/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2025-09-26-o-zero-impera/</loc>
     <lastmod>2025-09-26</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2026-01-14-leopoldina-traducao-livre/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2025-12-12-removendo-pareamento-logitech-powerplay-linux/</loc>
+    <lastmod>2025-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2026-01-08-postando-mastodon-do-mkdocs/</loc>
+    <lastmod>2026-01-08</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2026-01-14-leopoldina-traducao-livre/</loc>
     <lastmod>2026-01-14</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/2026-11-03-rpg-nao-e-jogo/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2026-03-10-instalando-invokeai-fedora-silverblue/</loc>
+    <lastmod>2026-03-10</lastmod>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/blog/2026-11-03-rpg-nao-e-jogo/</loc>
     <lastmod>2026-11-03</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/</loc>
+    <loc>https://www.titulomutante.com.br/blog/2026-11-16-vinte-anos-depois/</loc>
+    <lastmod>2026-11-16</lastmod>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/page/2/</loc>
+    <loc>https://www.titulomutante.com.br/blog/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/page/3/</loc>
+    <loc>https://www.titulomutante.com.br/blog/page/2/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/page/4/</loc>
+    <loc>https://www.titulomutante.com.br/blog/page/3/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/blog/page/5/</loc>
+    <loc>https://www.titulomutante.com.br/blog/page/4/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/</loc>
+    <loc>https://www.titulomutante.com.br/blog/page/5/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/conceito/</loc>
+    <loc>https://www.titulomutante.com.br/blog/page/6/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/conto/</loc>
+    <loc>https://www.titulomutante.com.br/tags/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/cotidiano/</loc>
+    <loc>https://www.titulomutante.com.br/tags/caverna-do-dragao/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/cronica/</loc>
+    <loc>https://www.titulomutante.com.br/tags/conceito/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/ensaio/</loc>
+    <loc>https://www.titulomutante.com.br/tags/conto/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/erotismo/</loc>
+    <loc>https://www.titulomutante.com.br/tags/cotidiano/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/erotico/</loc>
+    <loc>https://www.titulomutante.com.br/tags/cronica/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/fantasia/</loc>
+    <loc>https://www.titulomutante.com.br/tags/ensaio/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/ficcao-cientifica/</loc>
+    <loc>https://www.titulomutante.com.br/tags/erotismo/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/ficcao-historica/</loc>
+    <loc>https://www.titulomutante.com.br/tags/erotico/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/homenagem/</loc>
+    <loc>https://www.titulomutante.com.br/tags/fanfic/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/humor/</loc>
+    <loc>https://www.titulomutante.com.br/tags/fantasia/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/mecanicas/</loc>
+    <loc>https://www.titulomutante.com.br/tags/fedora/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/mentira/</loc>
+    <loc>https://www.titulomutante.com.br/tags/fedora-silverblue/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/morte/</loc>
+    <loc>https://www.titulomutante.com.br/tags/ficcao-cientifica/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/nostalgia/</loc>
+    <loc>https://www.titulomutante.com.br/tags/ficcao-historica/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/pessoal/</loc>
+    <loc>https://www.titulomutante.com.br/tags/github-actions/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/poema/</loc>
+    <loc>https://www.titulomutante.com.br/tags/github-pages/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/poema-ruim/</loc>
+    <loc>https://www.titulomutante.com.br/tags/homenagem/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/poesia-ruim/</loc>
+    <loc>https://www.titulomutante.com.br/tags/humor/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/queer/</loc>
+    <loc>https://www.titulomutante.com.br/tags/invokeai/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/realismo-magico/</loc>
+    <loc>https://www.titulomutante.com.br/tags/jekyll/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/regras/</loc>
+    <loc>https://www.titulomutante.com.br/tags/linux/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/relacionamento/</loc>
+    <loc>https://www.titulomutante.com.br/tags/logitech/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/romance/</loc>
+    <loc>https://www.titulomutante.com.br/tags/mastodon/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/sertao/</loc>
+    <loc>https://www.titulomutante.com.br/tags/mecanicas/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/sistema/</loc>
+    <loc>https://www.titulomutante.com.br/tags/mentira/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/suspense/</loc>
+    <loc>https://www.titulomutante.com.br/tags/mkdocs/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/teoria/</loc>
+    <loc>https://www.titulomutante.com.br/tags/morte/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/terror/</loc>
+    <loc>https://www.titulomutante.com.br/tags/nostalgia/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/tags/trecho/</loc>
+    <loc>https://www.titulomutante.com.br/tags/pessoal/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/</loc>
+    <loc>https://www.titulomutante.com.br/tags/poema/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/ficcoes/</loc>
+    <loc>https://www.titulomutante.com.br/tags/poema-ruim/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/jogos/</loc>
+    <loc>https://www.titulomutante.com.br/tags/poesia-ruim/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/literatura/</loc>
+    <loc>https://www.titulomutante.com.br/tags/powerplay/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/poema/</loc>
+    <loc>https://www.titulomutante.com.br/tags/queer/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/poesia/</loc>
+    <loc>https://www.titulomutante.com.br/tags/realismo-magico/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/rpg/</loc>
+    <loc>https://www.titulomutante.com.br/tags/regras/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/textos/</loc>
+    <loc>https://www.titulomutante.com.br/tags/relacionamento/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/categories/ttrpg/</loc>
+    <loc>https://www.titulomutante.com.br/tags/romance/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/</loc>
+    <loc>https://www.titulomutante.com.br/tags/sertao/</loc>
   </url>
   <url>
-    <loc>http://localhost:8000/pages/engenheiro/</loc>
+    <loc>https://www.titulomutante.com.br/tags/sistema/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/tags/suspense/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/tags/teoria/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/tags/terror/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/tags/token/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/tags/trecho/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/ficcoes/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/jogos/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/literatura/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/poema/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/poesia/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/rpg/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/tecnologia/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/textos/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/ttrpg/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/categories/tutorial/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/</loc>
+  </url>
+  <url>
+    <loc>https://www.titulomutante.com.br/pages/engenheiro/</loc>
   </url>
 </urlset>

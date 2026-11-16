@@ -1,0 +1,356 @@
+
+<!doctype html>
+<html lang="pt-BR">
+ 
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Postando no Mastodon a partir do MKDocs — Pato Zumbi</title>
+    <meta name="description" content="">
+    <link rel="canonical" href="https://www.titulomutante.com.br/blog/2026-01-08-postando-mastodon-do-mkdocs/">
+    <link rel="stylesheet" href="/css/light.944d4ae1a4.css">
+ 
+    <meta property="og:site_name" content="Pato Zumbi">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Postando no Mastodon a partir do MKDocs — Pato Zumbi">
+    <meta property="og:description" content="">
+    <meta property="og:url" content="https://www.titulomutante.com.br/blog/2026-01-08-postando-mastodon-do-mkdocs/">
+    <meta name="twitter:card" content="summary">
+ 
+    <link rel="alternate" type="application/rss+xml" title="Pato Zumbi" href="/rss.xml">
+ 
+ 
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/site.webmanifest">
+</head>
+ 
+<body>
+    <header class="site-header">
+    <div class="site-header__inner">
+
+        <div>
+            <a class="title-box" href="/">
+                <div class="custom-header-line">O Titulo de hoje é...</div>
+                <span class="site-title">Pato Zumbi</span>
+            </a>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false"
+            aria-controls="site-menu-drawer">
+            <svg class="menu-toggle__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" />
+            </svg>
+            <span class="sr-only">??menu??</span>
+        </button>
+
+        <div class="site-menu-drawer" id="site-menu-drawer">
+            <button type="button" class="drawer__close" id="menu-close">
+                <span aria-hidden="true">&times;</span>
+                <span class="sr-only">Fechar</span>
+            </button>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+    ☰
+</button>
+<nav class="site-menu">
+    <ul>
+        <li><a href="/blog/" class="">Artigos</a></li>
+        <li><a href="/pages/introducao/" class="">Sob um Céu Estranho</a></li>
+        <li><a href="/pages/projects/" class="">Projetinhos</a></li>
+        <li><a href="/pages/about/" class="">Sobre esse blog</a></li>
+    </ul>
+</nav>
+
+            
+        </div>
+
+    </div>
+
+    <div class="drawer__overlay" id="menu-overlay" hidden></div>
+</header>
+
+ 
+    <div class="site-layout">
+        <div class="sidebar-column" id="sidebar-drawer">
+            <button type="button" class="drawer__close" id="sidebar-close">
+                <span aria-hidden="true">&times;</span>
+                <span class="sr-only">??close??</span>
+            </button>
+
+<aside class="sidebar-toc">
+    <h2>Neste Artigo</h2>
+    <ul>
+    <li>
+        <a href="#organizando-a-casa">Organizando a casa</a>
+    </li>
+    <li>
+        <a href="#postando-no-mastodon">Postando no Mastodon</a>
+    </li>
+    <li>
+        <a href="#entao-o-que-e-last-post-sent">Então, o que é “last_post_sent”?</a>
+    </li>
+    <li>
+        <a href="#configurando-a-api-do-mastodon">Configurando a API do Mastodon</a>
+    </li>
+    <li>
+        <a href="#adicionando-github-secrets">Adicionando GitHub Secrets</a>
+    </li>
+    <li>
+        <a href="#alterando-a-github-action">Alterando a GitHub Action</a>
+    </li>
+    <li>
+        <a href="#concluindo">Concluindo</a>
+    </li>
+</ul>
+
+</aside>
+        </div>
+        <div class="drawer__overlay" id="sidebar-overlay" hidden></div>
+        <main class="site-content">
+            <nav class="breadcrumbs" aria-label="breadcrumbs">
+<a href="/">Pato Zumbi</a><span
+        class="breadcrumbs__sep">/</span>
+<a href="/blog/">Artigos</a><span
+        class="breadcrumbs__sep">/</span>
+<span class="breadcrumbs__current">Postando no Mastodon a partir do MKDocs</span></nav>
+
+            <button type="button" class="sidebar-toggle" id="sidebar-toggle" aria-expanded="false"
+                aria-controls="sidebar-drawer">
+                <span aria-hidden="true">&#9776;</span> Sessões
+            </button>
+<article class="document document--post">
+    <h1 class="document__title">Postando no Mastodon a partir do MKDocs</h1>
+    <p class="document__meta">
+        <time>8 de janeiro de 2026</time>
+    </p>
+    <div class="document__body">
+        <p>Toda solução nasce de uma necessidade, às vezes a necessidade é tão estúpida quanto a minha preguiça de escrever um <em>toot</em> com um resumo e um <em>link</em> para um <em>post</em> no meu <em>blog</em> (que, aliás, vê <em>posts</em> com uma frequência praticamente bissexta). Para evitar essa dor de cabeça de 30 segundos, resolvi gastar 8 horas tentando configurar o meu <em>blog</em> para fazer um <em>post</em> na minha conta do <em>Mastodon</em> sempre que eu publicar algo novo.</p>
+<p>Tenho que começar explicando porque, no meu caso, isso é mais complicado (nem tanto quanto eu imaginava, na verdade). Eu hospedo meu <em>blog</em>, feito com <em>MKDocs</em> + <em>Material</em>, no <em>GitHub Pages</em>. O <em>GitHub Pages</em> é um servidor estático, ou seja, eu não tenho como salvar nada dinamicamente nele, não posso usar um banco de dados nem modificar arquivos locais em tempo de execução. Para federar alguma coisa eu preciso de tudo isso, então não tem como federar um <em>blog</em> hospedado no <em>GitHub Pages</em>.</p>
+<p>Dito isso, o <em>Mastodon</em> tem uma API que facilita bastante o processo de postar automaticamente. Como eu não posso federar meu <em>blog</em>, postar atualizações automaticamente é a segunda melhor opção e eu vou explicar como eu configurei o meu processo no <em>GitHub Pages</em> para fazer isso. Apesar de eu estar fazendo isso usando <em>MKDocs</em> + <em>Material</em>, o processo vai precisar de pouca adaptação para ser replicado em com qualquer outro gerador de <em>site</em> estático hospedado no <em>GitHub Pages</em>.</p>
+<h3 class="odt-keep-with-next" id="organizando-a-casa">Organizando a casa</h3>
+<p>Primeiro de tudo, eu vou partir do pressuposto que você já tem um <em>site</em> funcionando no <em>GitHub Pages</em>. Existem zilhões de tutoriais de como hospedar um gerador de <em>site</em> estático por lá e isso está fora do escopo deste <em>post</em>.</p>
+<p>De início você vai ter que garantir que o <em>RSS</em> do seu <em>blog</em> esteja funcionando, se não estiver você vai ter que colocar pra funcionar antes de qualquer coisa. No caso do <em>MKDocs</em>, gerar <em>RSS</em> exige um <em>plugin</em> à parte que você deve instalar e configurar (a documentação oficial explica direitinho como fazer). Isso é necessário porque nós vamos usar um <em>script</em> em <em>python</em> que vai pegar a última entrada do arquivo de <em>RSS</em> do seu <em>blog</em> para saber o que postar. Isso facilita as coisas uma vez que o <em>RSS</em> já vem formatado para ser distribuído e centraliza todos os <em>posts</em> do <em>blog</em>.</p>
+<p><span class="odt-char-t3">Cada gerador de </span><em>site</em><span class="odt-char-t3"> estático tem uma forma diferente de apresentar o </span><em>RSS</em><span class="odt-char-t3">, você tem que descobrir como o seu faz. No caso do </span><em>MKDocs</em><span class="odt-char-t3">, ele gera 4 arquivos diferentes, um </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">feed_rss_created</span></span><span class="odt-char-t3"> para </span><em>posts</em><span class="odt-char-t3"> novos, e um </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">feed_rss_update</span></span><span class="odt-char-t3"> para atualizações de </span><em>posts</em><span class="odt-char-t3"> existentes, ambos numa versão </span><em>XML</em><span class="odt-char-t3"> e outra </span><em>JSON</em><span class="odt-char-t3">. Por razões de compatibilidade vamos usar a versão </span><em>XML</em><span class="odt-char-t3"> do </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">feed_rss_created</span></span><span class="odt-char-t3"> para alimentar o </span><em>script</em><span class="odt-char-t3">, já que </span><em>XML</em><span class="odt-char-t3"> costuma ser o padrão para arquivos </span><em>RSS</em><span class="odt-char-t3">. Em outros geradores o nome e a localização do arquivo vai variar, mas geralmente ele fica na raiz do </span><em>site</em><span class="odt-char-t3"> gerado e tem </span><em>RSS</em><span class="odt-char-t3"> no nome.</span></p>
+<h3 class="odt-keep-with-next" id="postando-no-mastodon">Postando no Mastodon</h3>
+<p><span class="odt-char-t3">Para fazer a postagem você precisa desse </span><em>script</em><span class="odt-char-t3"> </span><span class="odt-char-definition"><span class="odt-char-t5">abaixo,</span></span><span class="odt-char-t3"> </span><span class="odt-char-t5">e</span><span class="odt-char-t3">le roda depois depois da build e publicação do </span><em>site</em><span class="odt-char-t3"> na </span><em>GitHub Action</em><span class="odt-char-t3"> que faz esse trabalho. No caso do </span><em>MKDocs</em><span class="odt-char-t3">, depois de </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">mkdocs gh-deploy --force</span></span><span class="odt-char-t3">. </span></p>
+<p></p>
+<pre><code class="hl"><span class="hl-line">import os</span>
+<span class="hl-line">import requests</span>
+<span class="hl-line">import feedparser</span>
+<span class="hl-line">import re</span>
+<span class="hl-line"></span>
+<span class="hl-line"></span>
+<span class="hl-line">def <span class="tok-fn">read_last_post</span><span class="tok-punc">(</span>file<span class="tok-punc">)</span>:</span>
+<span class="hl-line">    if not os.path.<span class="tok-fn">exists</span><span class="tok-punc">(</span>file<span class="tok-punc">)</span>:</span>
+<span class="hl-line">        return None</span>
+<span class="hl-line">    with <span class="tok-fn">open</span><span class="tok-punc">(</span>file, <span class="tok-str">&quot;r&quot;</span><span class="tok-punc">)</span> as f:</span>
+<span class="hl-line">        return f.<span class="tok-fn">read</span><span class="tok-punc">(</span><span class="tok-punc">)</span>.<span class="tok-fn">strip</span><span class="tok-punc">(</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line"></span>
+<span class="hl-line">def <span class="tok-fn">write_last_post</span><span class="tok-punc">(</span>file, value<span class="tok-punc">)</span>:</span>
+<span class="hl-line">    with <span class="tok-fn">open</span><span class="tok-punc">(</span>file, <span class="tok-str">&quot;w&quot;</span><span class="tok-punc">)</span> as f:</span>
+<span class="hl-line">        f.<span class="tok-fn">write</span><span class="tok-punc">(</span>value<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line"></span>
+<span class="hl-line">STATE_FILE = <span class="tok-str">&quot;.github/last_post_sent&quot;</span></span>
+<span class="hl-line">RSS_FILE = <span class="tok-str">&quot;feed_rss_created.xml&quot;</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">instance = os.<span class="tok-fn">getenv</span><span class="tok-punc">(</span><span class="tok-str">&quot;MASTODON_INSTANCE&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line">token = os.<span class="tok-fn">getenv</span><span class="tok-punc">(</span><span class="tok-str">&quot;MASTODON_TOKEN&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">if not instance or not token:</span>
+<span class="hl-line">    <span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;No instance ot token configured.&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line">    <span class="tok-fn">exit</span><span class="tok-punc">(</span><span class="tok-num">0</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">workspace = os.<span class="tok-fn">getenv</span><span class="tok-punc">(</span><span class="tok-str">&quot;GITHUB_WORKSPACE&quot;</span>, os.<span class="tok-fn">getcwd</span><span class="tok-punc">(</span><span class="tok-punc">)</span><span class="tok-punc">)</span></span>
+<span class="hl-line">rss_path = os.path.<span class="tok-fn">join</span><span class="tok-punc">(</span>workspace, <span class="tok-str">&quot;site&quot;</span>, RSS_FILE<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">feed = feedparser.<span class="tok-fn">parse</span><span class="tok-punc">(</span>rss_path<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">if not feed.entries:</span>
+<span class="hl-line">    <span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;No items found in RSS.&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line">    <span class="tok-fn">exit</span><span class="tok-punc">(</span><span class="tok-num">0</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">latest = feed.entries<span class="tok-punc">[</span><span class="tok-num">0</span><span class="tok-punc">]</span></span>
+<span class="hl-line">post_id = <span class="tok-fn">getattr</span><span class="tok-punc">(</span>latest, <span class="tok-str">&quot;id&quot;</span>, latest.link<span class="tok-punc">)</span>.<span class="tok-fn">strip</span><span class="tok-punc">(</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">last_post = <span class="tok-fn">read_last_post</span><span class="tok-punc">(</span>STATE_FILE<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">if last_post == post_id:</span>
+<span class="hl-line">    <span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;Post already sent previously.&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line">    <span class="tok-fn">exit</span><span class="tok-punc">(</span><span class="tok-num">0</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">title = latest.title</span>
+<span class="hl-line">link = latest.link</span>
+<span class="hl-line">raw_summary = latest.<span class="tok-fn">get</span><span class="tok-punc">(</span><span class="tok-str">&quot;summary&quot;</span>, <span class="tok-str">&quot;&quot;</span><span class="tok-punc">)</span>.<span class="tok-fn">strip</span><span class="tok-punc">(</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">summary = re.<span class="tok-fn">sub</span><span class="tok-punc">(</span>r<span class="tok-str">&quot;&lt;.*?&gt;&quot;</span>, <span class="tok-str">&quot;&quot;</span>, raw_summary<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">message = f<span class="tok-str">&#x27;Novo post no blog: &quot;{title}&quot;\n\n{summary}\n\nLeia em: {link}&#x27;</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">try:</span>
+<span class="hl-line">    url = f<span class="tok-str">&quot;{instance}/api/v1/statuses&quot;</span></span>
+<span class="hl-line">    headers = <span class="tok-punc">{</span><span class="tok-str">&quot;Authorization&quot;</span>: f<span class="tok-str">&quot;Bearer {token}&quot;</span><span class="tok-punc">}</span></span>
+<span class="hl-line">    data = <span class="tok-punc">{</span><span class="tok-str">&quot;status&quot;</span>: message<span class="tok-punc">}</span></span>
+<span class="hl-line">    resp = requests.<span class="tok-fn">post</span><span class="tok-punc">(</span>url, headers=headers, data=data, timeout=<span class="tok-num">10</span><span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">    if resp.status_code == <span class="tok-num">200</span>:</span>
+<span class="hl-line">        <span class="tok-fn">write_last_post</span><span class="tok-punc">(</span>STATE_FILE, post_id<span class="tok-punc">)</span></span>
+<span class="hl-line">        <span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;Post successfully published on Mastodon!&quot;</span><span class="tok-punc">)</span></span>
+<span class="hl-line">    else:</span>
+<span class="hl-line">        <span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;Error publishing to Mastodon:&quot;</span>, resp.status_code, resp.text<span class="tok-punc">)</span></span>
+<span class="hl-line"></span>
+<span class="hl-line">except requests.RequestException as e:</span>
+<span class="hl-line"><span class="tok-fn">print</span><span class="tok-punc">(</span><span class="tok-str">&quot;Network error while posting to Mastodon:&quot;</span>, e<span class="tok-punc">)</span></span></code></pre>
+<p></p>
+<p><span class="odt-char-t3">Você precisa criar um arquivo contendo esse </span><em>script</em><span class="odt-char-t3"> no seu repositório, ele pode ter qualquer nome e ficar em qualquer lugar mas, de agora em diante, eu vou considerar que você usou o mesmo nome que eu: </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">mastodon_post.py</span></span><span class="odt-char-t3">, e que o colocou dentro de </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">.github/scripts/</span></span><span class="odt-char-t3"> (se esse diretório não existir, é só criar).</span></p>
+<p>As únicas coisas com as quais você tem que se preocupar nesse <em>script</em> são:</p>
+<p><span class="odt-char-source-5f-text"><span class="odt-char-t3">RSS_FILE:</span></span><span class="odt-char-t3"> Onde você tem que colocar o nome do arquivo de </span><em>RSS</em><span class="odt-char-t3"> do seu </span><em>site</em><span class="odt-char-t3">.</span></p>
+<p><span class="odt-char-source-5f-text"><span class="odt-char-t3">STATE_FILE:</span></span><span class="odt-char-t3"> Onde você coloca o caminho para o arquivo de estado (que vou explicar abaixo).</span></p>
+<p><span class="odt-char-source-5f-text"><span class="odt-char-t3">RSS_path:</span></span><span class="odt-char-t3"> Caso o arquivo </span><em>RSS</em><span class="odt-char-t3"> não fique diretamente dentro de </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">site</span></span><span class="odt-char-t3"> talvez tenha que mudar.</span></p>
+<h3 class="odt-keep-with-next" id="entao-o-que-e-last-post-sent">Então, o que é “last_post_sent”?</h3>
+<p>Considerando que esse <em>script</em> roda sempre que existe uma atualização (<em>commit</em>) no repositório que contém o <em>site</em>, e sempre vai pegar o último <em>post</em> e mandar pro <em>Mastodon</em>, é necessária alguma maneira de saber se esse <em>post</em> já foi enviado antes para evitar envios repetidos. Nem toda alteração no <em>site</em> (<em>commit</em>) vai ser um texto novo, às vezes você só adicionou uma figurinha no layout ou mudou o nome de alguma coisa.</p>
+<p>Pra saber isso, sempre que o <em>script</em> posta algo no <em>Mastodon</em> ela salva uma referência nesse arquivo dizendo que aquilo foi a última coisa postada. Assim, se o <em>site</em> é atualizado o <em>script</em> pega o último <em>post</em> e verifica se ele já foi postado, se tiver sido ele simplesmente não faz nada.</p>
+<p><span class="odt-char-t3">Você só precisa criar um arquivo chamado </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">last_post_sent</span></span><span class="odt-char-t3"> (assim, mesmo, sem extensão) e colocá-lo dentro do diretório </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">.github</span></span><span class="odt-char-t3">. Inicialmente ele estará em branco, sem nenhum conteúdo.</span></p>
+<h3 class="odt-keep-with-next" id="configurando-a-api-do-mastodon">Configurando a API do <em>Mastodon</em></h3>
+<p>Para poder postar no <em>Mastodon</em> você precisa de uma conta em um servidor, eu vou assumir que você tem uma. Pode ser tanto sua conta pessoal como uma conta criada especialmente para o seu <em>blog</em>, tanto faz.</p>
+<p><span class="odt-char-t3">Para poder postar automaticamente, você terá que ir até as </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">preferências</span></span><span class="odt-char-t3"> da conta, depois em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">desenvolvimento</span></span><span class="odt-char-t3">. Não sei se todos os servidores do </span><em>Mastodon</em><span class="odt-char-t3"> seguem esse mesmo caminho, e talvez as opções possam estar em inglês, mas vou usar o servidor em que eu tenho conta como base.</span></p>
+<p><span class="odt-char-t3">Uma vez em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">desenvolvimento</span></span><span class="odt-char-t3">, você precisa clicar no botão </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">novo aplicativo</span></span><span class="odt-char-t3">. Nessa tela, você vai escolher um nome para o aplicativo, por exemplo, “</span><em>Post Share</em><span class="odt-char-t3">”. De todos os quadradinhos de opções você só precisa que </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">write:statuses</span></span><span class="odt-char-t3"> esteja marcado, ele dá a permissão para criar </span><em>posts</em><span class="odt-char-t3">.</span></p>
+<p><span class="odt-char-t3">Em seguida, copie o valor do terceiro campo do inicio, que no meu servidor se chama </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">Seu código de acesso</span></span><span class="odt-char-t3">, vamos precisar dele depois. Pode salvar as modificações. Agora, na tela de </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">desenvolvimento</span></span><span class="odt-char-t3"> vai aparecer o nome do aplicativo que você escolheu a permissão que ele tem (</span><span class="odt-char-source-5f-text"><span class="odt-char-t3">write:statuses</span></span><span class="odt-char-t3">).</span></p>
+<h3 class="odt-keep-with-next" id="adicionando-github-secrets">Adicionando GitHub Secrets</h3>
+<p><span class="odt-char-t3">Talvez você tenha reparado que no </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">mastodon_post.py</span></span><span class="odt-char-t3"> não consta nem a url do servidor do </span><em>Mastodon</em><span class="odt-char-t3"> nem nenhuma credencial de acesso. Lógico que não podemos deixar essas informações abertas em um arquivo publico no </span><em>GitHub</em><span class="odt-char-t3"> pra qualquer um ver. Então como faz? O </span><em>GitHub</em><span class="odt-char-t3"> permite que criemos variáveis de ambiente encriptadas chamadas </span><em>GitHub Secrets</em><span class="odt-char-t3">, que só o dono do repositório consegue ver e que só o conteúdo do repositório consegue acessar.</span></p>
+<p><span class="odt-char-t3">Para criar um secret vá até o seu repositório, clique em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">settings</span></span><span class="odt-char-t3">, depois em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">secrets and variables</span></span><span class="odt-char-t3"> e então em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">action</span></span><span class="odt-char-t3">. Por fim, no botão </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">new repository secrets</span></span><span class="odt-char-t3">.</span></p>
+<p>Vamos precisar adicionar dois deles:</p>
+<p><span class="odt-char-source-5f-text"><span class="odt-char-t3">MASTODON_INSTANCE</span></span><span class="odt-char-t3">: que vai conter a url do servidor do </span><em>Mastodon</em><span class="odt-char-t3"> em que está a conta.</span></p>
+<p><span class="odt-char-source-5f-text"><span class="odt-char-t3">MASTODON_TOKEN</span></span><span class="odt-char-t3">: que vai conter o valor de </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">Seu código de acesso</span></span><span class="odt-char-t3"> que copiamos acima.</span></p>
+<h3 class="odt-keep-with-next" id="alterando-a-github-action">Alterando a GitHub Action</h3>
+<p><span class="odt-char-t3">Agora vamos alterar o arquivo da </span><em>GitHub Action</em><span class="odt-char-t3">, o arquivo que faz a build e publica o seu </span><em>site</em><span class="odt-char-t3">. Eu vou deixar o meu como referência </span><span class="odt-char-definition"><span class="odt-char-t5">aqui</span></span><span class="odt-char-t3">, mas para cada </span><em>site</em><span class="odt-char-t3"> ele vai ser diferente, então é só para referência mesmo. </span></p>
+<p></p>
+<pre><code class="hl"><span class="hl-line">name: ci</span>
+<span class="hl-line">on:</span>
+<span class="hl-line">  push:</span>
+<span class="hl-line">    branches:</span>
+<span class="hl-line">      - master</span>
+<span class="hl-line">      - main</span>
+<span class="hl-line">    paths-ignore:</span>
+<span class="hl-line">      - <span class="tok-str">&quot;.github/last_post_sent&quot;</span></span>
+<span class="hl-line">permissions:</span>
+<span class="hl-line">  contents: write</span>
+<span class="hl-line">jobs:</span>
+<span class="hl-line">  deploy:</span>
+<span class="hl-line">    runs-on: ubuntu-latest</span>
+<span class="hl-line">    steps:</span>
+<span class="hl-line">      - uses: actions/checkout@v4</span>
+<span class="hl-line">      - name: Configure Git Credentials</span>
+<span class="hl-line">        run: |</span>
+<span class="hl-line">          git config user.name github-actions<span class="tok-punc">[</span>bot<span class="tok-punc">]</span></span>
+<span class="hl-line">          git config user.email <span class="tok-num">41898282</span>+github-actions<span class="tok-punc">[</span>bot<span class="tok-punc">]</span>@users.noreply.github.com</span>
+<span class="hl-line">      - uses: actions/setup-python@v5</span>
+<span class="hl-line">        with:</span>
+<span class="hl-line">          python-version: <span class="tok-num">3</span>.x</span>
+<span class="hl-line">      - run: echo <span class="tok-str">&quot;cache_id=$(date --utc &#x27;+%V&#x27;)&quot;</span> &gt;&gt; $GITHUB_ENV</span>
+<span class="hl-line">      - uses: actions/cache@v4</span>
+<span class="hl-line">        with:</span>
+<span class="hl-line">          key: mkdocs-material-$<span class="tok-punc">{</span><span class="tok-punc">{</span> env.cache_id <span class="tok-punc">}</span><span class="tok-punc">}</span></span>
+<span class="hl-line">          path: .cache</span>
+<span class="hl-line">          restore-keys: |</span>
+<span class="hl-line">            mkdocs-material-</span>
+<span class="hl-line">      - run: pip install mkdocs-material</span>
+<span class="hl-line">      - run: pip install mkdocs-rss-plugin</span>
+<span class="hl-line">      - run: pip install feedparser</span>
+<span class="hl-line">      - run: pip install requests</span>
+<span class="hl-line">      - run: mkdocs gh-deploy --force</span>
+<span class="hl-line">      - name: Post to Mastodon via RSS </span>
+<span class="hl-line">        run: python .github/scripts/mastodon_post.py </span>
+<span class="hl-line">        env: </span>
+<span class="hl-line">          MASTODON_INSTANCE: $<span class="tok-punc">{</span><span class="tok-punc">{</span> secrets.MASTODON_INSTANCE <span class="tok-punc">}</span><span class="tok-punc">}</span> </span>
+<span class="hl-line">          MASTODON_TOKEN: $<span class="tok-punc">{</span><span class="tok-punc">{</span> secrets.MASTODON_TOKEN <span class="tok-punc">}</span><span class="tok-punc">}</span></span>
+<span class="hl-line">      - name: Commit last post send state</span>
+<span class="hl-line">        run: |</span>
+<span class="hl-line">          if <span class="tok-punc">[</span><span class="tok-punc">[</span> -f .github/last_post_sent <span class="tok-punc">]</span><span class="tok-punc">]</span>; then            </span>
+<span class="hl-line">            git add .github/last_post_sent</span>
+<span class="hl-line">            git diff --cached --quiet || git commit -m <span class="tok-str">&quot;chore: last post sent updated&quot;</span></span>
+<span class="hl-line">            git push</span>
+<span class="hl-line">	    fi</span></code></pre>
+<p></p>
+<p>Independente de como for o seu, as alterações a se fazer nele são as mesmas.</p>
+<p><span class="odt-char-t3">Primeiro, você precisa adicionar o </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">last_post_sent</span></span><span class="odt-char-t3"> ao </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">paths-ignore</span></span><span class="odt-char-t3">. Isso faz com que, quando esse arquivo for alterado (</span><em>committed</em><span class="odt-char-t3">), ela não dispare a </span><em>GitHub Action</em><span class="odt-char-t3">. Sem isso, teríamos um loop infinito já que quando o </span><em>script</em><span class="odt-char-t3"> posta alguma coisa ele altera o </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">last_post_sent</span></span><span class="odt-char-t3"> e essa alteração é, depois, confirmada (</span><em>committed</em><span class="odt-char-t3">) automaticamente pela </span><em>GitHub Action</em><span class="odt-char-t3">. Como qualquer alteração (</span><em>commit</em><span class="odt-char-t3">) ativa a </span><em>GitHub Action</em><span class="odt-char-t3">, o processo se repetiria infinitamente. Para isso, adicione o </span><span class="odt-char-t3">trecho abaixo no </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">push</span></span><span class="odt-char-t3"> depois do </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">branches</span></span><span class="odt-char-t3"> (na dúvida, olhe como está no meu).</span></p>
+<p></p>
+<pre><code class="hl"><span class="hl-line">paths-ignore:</span>
+<span class="hl-line">      - <span class="tok-str">&quot;.github/last_post_sent&quot;</span></span></code></pre>
+<p><span class="odt-char-t3">Depois disso, precisamos adicionar as dependências do </span><em>script</em><span class="odt-char-t3"> </span><em>python</em><span class="odt-char-t3"> na instalação geral. No caso do </span><em>MKDocs</em><span class="odt-char-t3">, ela já é instalado via </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">python pip</span></span><span class="odt-char-t3">, então eu só adicionei abaixo:</span></p>
+<p></p>
+<pre><code class="hl"><span class="hl-line">- run: pip install feedparser</span>
+<span class="hl-line">- run: pip install requests </span></code></pre>
+<p>Eu tenho quase certeza que a instalação base já vem com <em>python</em>, independente do gerador de <em>sites</em> que você está usando. Então, adicionar isso ai abaixo da parte do arquivo onde seu gerador de <em>sites</em> está sendo instalado deve funcionar.</p>
+<p><span class="odt-char-t3">Por último, você vai precisar adicionar no final do arquivo a parte que executa o </span><em>script</em><span class="odt-char-t3"> </span><em>python</em><span class="odt-char-t3"> e confirma a alteração do </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">las_post_send</span></span><span class="odt-char-t3"> com:</span></p>
+<p></p>
+<pre><code class="hl"><span class="hl-line">run: python .github/scripts/mastodon_post.py </span>
+<span class="hl-line">        env: </span>
+<span class="hl-line">          MASTODON_INSTANCE: $<span class="tok-punc">{</span><span class="tok-punc">{</span> secrets.MASTODON_INSTANCE <span class="tok-punc">}</span><span class="tok-punc">}</span> </span>
+<span class="hl-line">          MASTODON_TOKEN: $<span class="tok-punc">{</span><span class="tok-punc">{</span> secrets.MASTODON_TOKEN <span class="tok-punc">}</span><span class="tok-punc">}</span></span>
+<span class="hl-line">      - name: Commit last post send state</span>
+<span class="hl-line">        run: |</span>
+<span class="hl-line">          if <span class="tok-punc">[</span><span class="tok-punc">[</span> -f .github/last_post_sent <span class="tok-punc">]</span><span class="tok-punc">]</span>; then            </span>
+<span class="hl-line">            git add .github/last_post_sent</span>
+<span class="hl-line">            git diff --cached --quiet || git commit -m <span class="tok-str">&quot;chore: last post sent updated&quot;</span></span>
+<span class="hl-line">            git push</span>
+<span class="hl-line">          fi</span></code></pre>
+<p><strong>Importante:</strong> Se você, por qualquer motivo, não usou os nomes de arquivos e as localizações que eu sugeri, você tem que alterar nos arquivos pra que tudo fique correto. confira as seguintes partes estão apontando para os arquivos e locais corretos:</p>
+<p><span class="odt-char-t3">Em </span><span class="odt-char-source-5f-text"><span class="odt-char-t3">mastodon_post.py</span></span><span class="odt-char-t3"> as variaveis:</span></p>
+<pre><code class="hl"><span class="hl-line">RSS_FILE</span>
+<span class="hl-line"></span>
+<span class="hl-line">STATE_FILE</span>
+<span class="hl-line"></span>
+<span class="hl-line">RSS_path</span></code></pre>
+<p>No seu arquivo de <em>GitHub Action</em> as linhas:</p>
+<pre><code class="hl"><span class="hl-line">run: python .github/scripts/mastodon_post.py</span>
+<span class="hl-line"></span>
+<span class="hl-line">if <span class="tok-punc">[</span><span class="tok-punc">[</span> -f .github/last_post_sent <span class="tok-punc">]</span><span class="tok-punc">]</span>; then</span>
+<span class="hl-line"></span>
+<span class="hl-line">git add .github/last_post_sent</span></code></pre>
+<h3 class="odt-keep-with-next" id="concluindo">Concluindo</h3>
+<p>Caso tudo nada dê errado, se o seu <em>blog</em> já tiver algum <em>post</em>, assim que você confirmar essas alterações o último <em>post</em> vai ser repostado automaticamente pela conta do <em>Mastodon</em> configurada.</p>
+    </div>
+    <p class="document__tags">
+<a class="tag" href="/tags/mastodon/">mastodon</a><a class="tag" href="/tags/mkdocs/">mkdocs</a><a class="tag" href="/tags/github-pages/">github pages</a><a class="tag" href="/tags/github-actions/">github actions</a><a class="category" href="/categories/tecnologia/">tecnologia</a><a class="category" href="/categories/tutorial/">tutorial</a>    </p>
+
+    <nav class="post-nav">
+<a class="post-nav__prev" href="/blog/2025-12-12-removendo-pareamento-logitech-powerplay-linux/">&larr; Removendo pareamento do Logitech Powerplay no Linux</a><a class="post-nav__next" href="/blog/2026-01-14-leopoldina-traducao-livre/">Leopoldina em tradução livre &rarr;</a>    </nav>
+</article>
+        </main>
+    </div>
+ 
+    <footer class="site-footer">
+    <div class="footer-elements">
+        <div class="footer-info">
+            <div>2026 &copy; Pato Zumbi</div>
+            <div>
+                Feito com
+                <a id="asteria-link" href="https://github.com/kriptolix/Asteria-Project">Asteria</a>
+            </div>
+        </div>
+        
+<div class="social-links">
+    <a href="https://ursal.zone/@Kriptolix" class="social-link" aria-label="Mastodon" title="Mastodon" rel="me noopener">
+            <img src="/images/mastodon.b27197d1e4.svg" alt="Mastodon">
+    </a>
+    <a href="https://github.com/kriptolix" class="social-link" aria-label="Github" title="Github" rel="me noopener">
+            <img src="/images/github.3bf8cceead.svg" alt="Github">
+    </a>
+    <a href="https://www.titulomutante.com.br/feed_rss_created.xml" class="social-link" aria-label="RSS" title="RSS" rel="me noopener">
+            <img src="/images/rss.b31e1d6c31.svg" alt="RSS">
+    </a>
+</div>
+
+    </div>
+</footer>
+
+ 
+    <script src="/js/nav.84f5c1e02d.js" defer></script>
+</body>
+ 
+</html>
+ 
