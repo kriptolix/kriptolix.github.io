@@ -1,0 +1,94 @@
+{
+    "arquetipo": {
+        "nome": "O Comandante",
+        "descricao": "O Comandante mantém a tripulação coesa. Sua presença garante que o grupo não se desfaça diante das pressões e a sua visão ajuda a evitar problemas antes que aconteçam."
+    },
+
+    "competencias": [
+        {
+            "nome": "Navegar",
+            "descricao": "Saber como chegar onde precisa ir e lidar com os meios para chegar lá."
+            
+        },
+        {
+            "nome": "Acordos",
+            "descricao": "Encontrar uma razão para seres com interesses opostos trabalharem juntos."
+            
+        },
+        {
+            "nome": "Intuição",
+            "descricao": "Notar quando há algo estranho em indivíduos ou circunstâncias e saber ler nas entrelinhas."
+            
+        }
+    ],
+
+    "habilidades": [
+        {
+            "nome": "Nervos de Aço",
+            "descricao": "Marque Estresse de acordo com o grau da Consequência (Limitada: 1, Moderada: 2, Intensa: 4, Dramática: 8) para evitar completamente uma Consequência mental (medo, pânico, confusão, manipulação psíquica, etc)."
+        },
+        {
+            "nome": "Voz de Comando",
+            "descricao": "Uma vez por cena, marque Estresse e permita que todos os aliados presentes removam uma Condição Limitada (ex.: abalado, hesitante, desorientado, em pânico etc.), explicando como suas palavras os ajudaram."
+        },
+        {
+            "nome": "Recuo Tático",
+            "descricao": "Numa ação de fuga, marque estresse e ignore a rolagem que seria necessária. Considere que a retirada foi segura, desde que haja um caminho plausível na ficção. Marque 1 ponto de Estresse a mais para cada aliado que quiser incluir na retirada."
+        },
+        {
+            "nome": "Fogo Coordenado",
+            "descricao": "Uma vez por cena, escolha um alvo. Se dois ou mais aliados agirem contra ele, aumente em um grau a maior Consequência causada a ele."
+        },
+        {
+            "nome": "Parley",
+            "descricao": "Uma vez por cena, diante de uma ameaça consciente, você pode iniciar um diálogo mesmo quando isso parecer improvável. Enquanto você fala, a ameaça hesita e não realiza ataques direcionados a você ou aos seus aliados — o efeito termina imediatamente se alguém atacar."
+        },
+        {
+            "nome": "Cobertura Móvel",
+            "descricao": "Quando estiver pilotando um veículo, marque Estresse e declare que uma Consequência vinda de uma ameaça à distância que atingiria um aliado adjacente é redirecionada ao veículo. O veículo sofre Consequências normalmente."
+        },        
+        {
+            "nome": "Janela de Oportunidade",
+            "descricao": "Após uma Consequência ser anunciada pelo narrador, marque estresse e haja antes dessa consequência se concretizar. Consequência não é evitada, mas a situação pode alterar como ela acontece. Marque 1 ponto de Estresse para cada aliado a quem queira estender esse benefício."
+        },
+        {
+            "nome": "Plano de Contingência ",
+            "descricao": "Uma vez por cena, quando uma falha ou evento inesperado criar uma Complicação, marque Estresse de acordo com o nível (Limitada: 1, Moderada: 2, Intensa: 3, Dramática: 4) para anular essa Complicação."
+        }       
+    ],
+
+    "equipamentos": [
+        {
+            "nome": "Pad",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Lanterna",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Cantil",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Arma improvisada",
+            "custo": { "tipo": "alternativo", "valores": [1, 2] }
+        },
+        {
+            "nome": "Visor Óptico Digital",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Escudo de Campo Pessoal",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Traje Exoambiental Modular",
+            "custo": { "tipo": "fixo", "valor": 3 }
+        },
+        {
+            "nome": "Veículo Leve de Reconhecimento",
+            "custo": { "tipo": "fixo", "valor": 3 }
+        }
+    ]
+}

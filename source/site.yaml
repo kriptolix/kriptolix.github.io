@@ -1,0 +1,40 @@
+site:
+  title: "Pato Zumbi"
+  description: ""
+  url: "https://www.titulomutante.com.br"
+  language: "pt-BR"
+  home_page: "blog"
+
+theme:
+  name: "monocerus"   
+
+output: 
+  directory: "../docs"
+
+menu:
+  - "blog"    
+  - "introdução"    
+  - "projects"    
+  - "about"
+
+nav:
+  - "introdução":
+    - "basico"    
+    - "criação_personagem":
+      - "arquetipos"
+      - "aspectos"
+      - "passados"
+      - "motivações"
+      - "fraquezas"
+      - "habilidades"         
+
+social:
+  - platform: mastodon
+    url: "https://ursal.zone/@Kriptolix"
+    label: Mastodon
+  - platform: github
+    url: "https://github.com/kriptolix"
+    label: Github
+  - platform: rss
+    url: "https://www.titulomutante.com.br/feed_rss_created.xml"
+    label: RSS  

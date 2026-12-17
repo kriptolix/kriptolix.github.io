@@ -1,0 +1,24 @@
+toc: true
+navigation: false
+
+theme_variants:
+  - "light"  
+
+default_variant: "light"
+
+known_platforms:  
+  - "discord" 
+  - "e-mail" 
+  - "facebook" 
+  - "github" 
+  - "gitlab" 
+  - "gmail" 
+  - "instagram" 
+  - "mastodon" 
+  - "rss" 
+  - "telegram" 
+  - "x" 
+  - "youtube"
+
+
+

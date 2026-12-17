@@ -1,0 +1,94 @@
+{
+    "arquetipo": {
+        "nome": "O Combatente",
+        "descricao": "O Combatente é o escudo entre a tripulação e a extinção. Treinado para agir sob pressão, ele é a força pra ser usada quando tudo mais falha."
+    },
+
+    "competencias": [
+        {
+            "nome": "Combate",
+            "descricao": "Saber usar violência, seja com as próprias mãos, seja com qualquer arma que esteja ao alcance."
+            
+        },
+        {
+            "nome": "Pressão",
+            "descricao": "Fazer aquilo que está diante de você recuar, ceder ou obedecer antes começar uma luta."
+            
+        },
+        {
+            "nome": "Ameaças",
+            "descricao": "Reconhecer o perigo, antecipar como ele vai agir e saber onde está sua fraqueza."
+            
+        }
+    ],
+
+    "habilidades": [
+        {
+            "nome": "Tiro de Cobertura",
+            "descricao": "Marque Estresse e escolha um aliado próximo. Até o fim da cena, as Consequências de ataques à distância dirigidos a ele vindos da direção que você está suprimindo com fogo diminuem um grau. "
+        },
+        {
+            "nome": "Instinto de Patrulha",
+            "descricao": "Você pode diminuir um grau qualquer Consequência sofrida ao lidar com uma emboscada, seja por você ou por seus aliados. Marque Estresse para cada personagem que quiser afetar."
+        },
+        {
+            "nome": "Arma Reserva",
+            "descricao": "Caso você perca todas as armas que carrega ou elas sejam inutilizadas, marque Estresse e declare que você tem outra arma que estava oculta. A arma é pequena e tem Agravante Elevado. "
+        },
+        {
+            "nome": "Desarme e Reversão",
+            "descricao": "Uma vez por cena, marque Estresse de acordo com o grau de dificuldade (Baixo: 0, Padrão: 1, Razoável: 2, Elevado: 3, Superior: 4) para desarmar um oponente. Marque 1 ponto de Estresse adicional para tomar para si a arma do oponente."
+        },
+        {
+            "nome": "Mirar no Motor",
+            "descricao": "Uma vez por cena, ao ter sucesso num ataque usando uma arma de fogo contra uma máquina ou veículo, marque estresse e cause uma Consequência ignorando qualquer diferença de Magnitude, se houver, entre você e o alvo."
+        },
+        {
+            "nome": "Atrás de Mim",
+            "descricao": "Marque Estresse e declare que está protegendo um personagem específico: qualquer Consequência que fosse afetar o aliado é redirecionada para você — e você usa seu próprio Atenuante contra ela, considerando-o um grau maior."
+        },        
+        {
+            "nome": "Controle de Respiração",
+            "descricao": "Marque Estresse e ignore completamente quaisquer Condições ou efeitos ambientais que atrapalhariam sua mira (medo, vento forte, fumaça, escuridão parcial, exaustão) até o fim da cena."
+        },
+        {
+            "nome": "Último Homem",
+            "descricao": "Mesmo após receber uma Consequência Dramática, Marque estresse e você continua agindo até o fim da cena (mas ainda sofre as penalidades) sem precisar Superar Limites, desde que pelo menos um dos seus aliados ainda esteja de pé."
+        }       
+    ],
+
+    "equipamentos": [
+        {
+            "nome": "Pad Científico",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Lanterna",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Cantil",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Pistola de Pulso Compacta",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Lâmina Monomolecular",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Escudo de Campo Pessoal",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Granada de Plasma Térmico",
+            "custo": { "tipo": "unidades", "min": 1, "max": 3 }
+        },
+        {
+            "nome": "Fuzil Gauss",
+            "custo": { "tipo": "fixo", "valor": 2 }
+        }
+    ]
+}

@@ -1,0 +1,27 @@
+{# Renders the social icon row. `links` is `site.social` — a list of
+   SocialLink(platform, url, label). Expects an icon at
+   /images/<platform lowercased>.svg (via the `asset()` global, so it
+   still resolves correctly if fingerprinting is on). Renders nothing at
+   all when `links` is empty, so a caller never needs its own
+   `{% if site.social %}` guard around this. #}
+   
+{% macro render_social_links(links, known_platforms) %}
+{% if links %}
+{% set icon_platforms = known_platforms | map("lower") | list %}
+
+<div class="social-links">
+    {% for item in links %}
+    {% set plat = item.platform | lower %}
+    <a href="{{ item.url }}" class="social-link" aria-label="{{ item.label }}" title="{{ item.label }}" rel="me noopener">
+        {% if plat in icon_platforms %}
+            <img src="{{ asset('/images/' ~ plat ~ '.svg') }}" alt="{{ item.label }}">
+        {% else %}
+            <span class="social-initials" aria-hidden="true">
+                {{ item.initials }}
+            </span>
+        {% endif %}
+    </a>
+    {% endfor %}
+</div>
+{% endif %}
+{% endmacro %}

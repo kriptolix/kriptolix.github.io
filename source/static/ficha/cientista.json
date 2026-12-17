@@ -1,0 +1,94 @@
+{
+    "arquetipo": {
+        "nome": "O Cientista",
+        "descricao": "O Cientista coleta dados, interpreta padrões e aplica lógica para enfrentar o inesperado. Além de respostas, ele oferece armas contra o desconhecido."
+    },
+
+    "competencias": [
+        {
+            "nome": "Teoria",
+            "descricao": "Encontrar uma explicação quando o universo começa a fazer coisas que não deveria."
+            
+        },
+        {
+            "nome": "Princípios",
+            "descricao": "Usar as leis da natureza para fazer algo acontecer."
+            
+        },
+        {
+            "nome": "Aparelhos",
+            "descricao": "Construir e modificar equipamentos para observar, medir ou produzir fenômenos."
+            
+        }
+    ],
+
+    "habilidades": [
+        {
+            "nome": "Método Científico Acelerado",
+            "descricao": "Uma vez por cena, ao observar um fenômeno desconhecido (campo de energia, anomalia, criatura com propriedades estranhas), escolha um personagem: ele ignora completamente a primeira Consequência que sofrer vinda desse fenômeno. Marque Estresse para cada outro personagem ao qual quiser estender esse benefício."
+        },
+        {
+            "nome": "Experimento Controlado",
+            "descricao": "Uma vez por cena, ao realizar uma rolagem para lidar com fenômenos desconhecidos ou perigosos, a primeira Consequência que você sofre é reduzida em um grau."
+        },
+        {
+            "nome": "O que é essa coisa...",
+            "descricao": "Marque Estresse para identificar uma verdade útil sobre um organismo: fraqueza, toxina, forma de neutralização, ponto vulnerável biológico etc. Funciona uma vez por tipo de organismo."
+        },
+        {
+            "nome": "Catalisador Improvisado",
+            "descricao": "Se tiver substâncias químicas disponíveis, misture-as, marque Estresse e declare um efeito químico plausível: corrosão, fumaça, solvente, etc. O efeito é considerado Moderado."
+        },
+        {
+            "nome": "Sobrecarga",
+            "descricao": "Uma vez por cena, destrua um equipamento que possua fonte de energia ou potencial para explodir e cause uma explosão com Consequências Moderadas em alcance Próximo, com Magnitude equivalente à do equipamento destruído."
+        },
+        {
+            "nome": "Instrumentação Improvisada",
+            "descricao": "Marque Estresse e explique como usa o que estiver à mão para reproduzir o efeito de um equipamento de análise (sensor, medidor, bússola etc.) sem possuir o equipamento necessário."
+        },        
+        {
+            "nome": "Adaptação de Protocolo",
+            "descricao": "Quando uma solução científica ou tecnológica falha ou gera um resultado inesperado, você propõe uma abordagem alternativa. Marque Estresse e a próxima rolagem relacionada ao mesmo problema é realizada com Controle um grau maior."
+        },
+        {
+            "nome": "Cálculo de Trajetória",
+            "descricao": "Marque Estresse e oriente um aliado. Na próxima vez que ele fizer uma rolagem que envolva ângulo, tempo ou distância (ex.: arremesso, tiro de precisão, salto entre plataformas móveis), a ação é realizada com Controle um grau maior."
+        }       
+    ],
+
+    "equipamentos": [
+        {
+            "nome": "Pad Científico",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Lanterna",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Cantil",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Arma improvisada",
+            "custo": { "tipo": "alternativo", "valores": [1, 2] }
+        },
+        {
+            "nome": "Scanner Multianalítico ",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Drone Modular",
+            "custo": { "tipo": "fixo", "valor": 2 }
+        },
+        {
+            "nome": "Substrato Quimioadaptativo",
+            "custo": { "tipo": "unidades", "min": 1, "max": 3 }
+        },
+        {
+            "nome": "Laboratório Portátil",
+            "custo": { "tipo": "fixo", "valor": 3 }
+        }
+    ]
+}
