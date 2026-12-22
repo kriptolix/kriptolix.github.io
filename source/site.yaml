@@ -13,20 +13,10 @@ output:
 
 menu:
   - "blog"    
-  - "introdução"    
+  - "suce-livro"    
   - "projects"    
   - "about"
-
-nav:
-  - "introdução":
-    - "basico"    
-    - "criação_personagem":
-      - "arquetipos"
-      - "aspectos"
-      - "passados"
-      - "motivações"
-      - "fraquezas"
-      - "habilidades"         
+        
 
 social:
   - platform: mastodon

@@ -1,0 +1,94 @@
+{
+    "arquetipo": {
+        "nome": "O Primitivo",
+        "descricao": "Originário de uma cultura caçadora-coletora, o Primitivo domina os ritmos da natureza, conhece plantas, animais e padrões climáticos e sabe sobreviver onde tecnologia nenhuma funciona."
+    },
+
+    "competencias": [
+        {
+            "nome": "Território",
+            "descricao": "Encontrar seu caminho e aquilo de que precisa, mesmo em lugares que não conhece."
+            
+        },
+        {
+            "nome": "Natureza",
+            "descricao": "Reconhecer o que vive ao seu redor, seus hábitos, seus sinais e o que pode oferecer."
+            
+        },
+        {
+            "nome": "Guerrear",
+            "descricao": "Lutar com as armas que conhece, usar o terreno a seu favor e transformar o ambiente em uma arma."
+            
+        }
+    ],
+
+    "habilidades": [
+        {
+            "nome": "Armadilha Relâmpago",
+            "descricao": "Uma vez por cena, escolha um ponto do terreno: a primeira criatura que o atravessar sofre uma Consequência Moderada adequada ao tipo de armadilha (quedas, golpes, enredamentos, estacas improvisadas etc.)."
+        },
+        {
+            "nome": "Comunhão Selvagem",
+            "descricao": "Uma vez por cena, você pode interagir de forma não verbal com um animal, obtendo passagem segura, evitando um confronto ou garantindo uma reação favorável."
+        },
+        {
+            "nome": "Mimetismo",
+            "descricao": "Num ambiente natural, marque Estresse para se tornar totalmente imperceptível enquanto estiver imóvel durante uma cena."
+        },
+        {
+            "nome": "Pegada Fantasma",
+            "descricao": "Marque Estresse e o grupo inteiro que está sob sua liderança direta se torna indetectável por rastreamento visual em ambiente natural durante uma cena."
+        },
+        {
+            "nome": "Medicina da Floresta",
+            "descricao": "Marque Estresse e, em um minuto de preparo, crie um remédio natural que diminui uma Consequência (envenenamento, infecção, dor, febre) em um grau."
+        },
+        {
+            "nome": "Sentidos Aguçados ",
+            "descricao": "Quando o grupo cai em uma armadilha natural (ninho, terreno instável, predador camuflado), reduza em um grau qualquer Consequência sofrida por um personagem. Marque Estresse para cada personagem que quiser afetar."
+        },        
+        {
+            "nome": "Caçador Incansável",
+            "descricao": "Marque Estresse e nenhum alvo se deslocando a pé consegue despistar você em ambiente natural. Você sempre pode alcançá-lo ou se colocar à frente dele."
+        },
+        {
+            "nome": "Vigor da Natureza ",
+            "descricao": "Ambientes selvagens são considerados seguros por você para questões de Descanso Completo."
+        }       
+    ],
+
+    "equipamentos": [
+        {
+            "nome": "Pad Científico",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Lanterna",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Cantil",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Arma improvisada",
+            "custo": { "tipo": "alternativo", "valores": [1, 2] }
+        },
+        {
+            "nome": "Scanner Multianalítico ",
+            "custo": { "tipo": "fixo", "valor": 1 }
+        },
+        {
+            "nome": "Drone Modular",
+            "custo": { "tipo": "fixo", "valor": 2 }
+        },
+        {
+            "nome": "Substrato Quimioadaptativo",
+            "custo": { "tipo": "unidades", "min": 1, "max": 3 }
+        },
+        {
+            "nome": "Laboratório Portátil",
+            "custo": { "tipo": "fixo", "valor": 3 }
+        }
+    ]
+}

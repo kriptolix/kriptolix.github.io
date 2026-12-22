@@ -29,45 +29,37 @@
         },
         {
             "nome": "Suporte Remoto",
-            "descricao": "Em uma luta, utilizando um equipamento que tenha algum tipo de fonte de energia, você o sobrecarrega para causar uma explosão. Uma vez por cena, destrua um equipamento que possua fonte de energia ou potencial para explodir e cause uma explosão com Consequências Moderadas e alcance próximo da mesma categoria do equipamento destruído."
+            "descricao": "Marque Estresse e faça uma rolagem como você estivesse tratando o personagem pessoalmente."
         },
         {
-            "nome": "Ajuste Fino",
-            "descricao": "Você calibra um dispositivo para operar além dos padrões normais — mas com risco. Um equipamento do grupo é considerado Superior em sua próxima ação. Se o resultado da ação for uma falha, o equipamento é destruído."
+            "nome": "Vacina de Emergência",
+            "descricao": "Aplique o agente protetor antes de um personagem entrar em contato perigo biológico ou ambiental específico (vírus, bactérias, parasitas, toxinas, radiação, etc) e ele ficará protegido de Consequências vindas desse perigo até o fim da cena. Marque 1 ponto de Estresse para cada personagem que quiser proteger."
         },
         {
-            "nome": "Interface Improvisada",
-            "descricao": "Com fios expostos, chips avulsos e muito talento, você força comunicação com dispositivos incompatíveis. Marque estresse para se conectar e interagir com qualquer sistema, mesmo alienígena ou sem linguagem conhecida: abrir portas, acessar registros básicos, ativar comandos simples."
+            "nome": "Medicina de Campo",
+            "descricao": "Marque Estresse para realizar um procedimento sem o equipamento necessário, considerando seu nível de Controle como se tivesse uma ferramenta adequada."
         },
         {
-            "nome": "Reparo temporário",
-            "descricao": "Quando tudo parece perdido, você realiza um milagre. Marque estresse para consertar instantaneamente qualquer equipamento ou sistema danificado. Ele permanece funcionando até o final da cena."
+            "nome": "Foco Cirúrgico",
+            "descricao": "Marque Estresse e, até o fim da cena, ignore qualquer Condição não Dramática que imporia penalidade ou interrupção às suas ações de tratamento médico."
         },
         {
-            "nome": "Ressonância Controlada",
-            "descricao": "Usando ferramentas vibratórias, scanners e conhecimento técnico, você enfraquece materiais ou estruturas. Uma vez por cena, escolha um objeto, porta ou estrutura. A próxima Consequência que o objeto sofrer aumenta um Grau."
+            "nome": "Repouso Terapêutico",
+            "descricao": "Durante um descanso parcial, marque 1 ponto de Estresse por aliado que descanse sob seus cuidados para que cada um remova uma Consequência Física Limitada."
         },
         {
-            "nome": "Reconfiguração Rápida",
-            "descricao": "Você canibaliza equipamento para criar outro com novas funções. Uma vez por cena, escolha um equipamento funcional que você tenha em mãos e explique como você o configura para uma outra função. Um scanner que vira uma arma sônica, um teaser se torna uma bateria, etc."
+            "nome": "Isso vai ajudar",
+            "descricao": "Marque Estresse conforme o grau da Condição não Dramática (Moderada: 1, Intensa: 2) para que o personagem ignore as penalidades dessa Condição durante uma cena."
         },
         {
-            "nome": "Drone de observação",
-            "descricao": "Você constrói um pequeno drone capaz de ser enviado para observar e coletar informações. Uma vez por cena, marque estresse para ter visão aérea de um lugar, escutar uma conversa ou mapear uma estrutura."
-        },
-        {
-            "nome": "Voo suborbital",
-            "descricao": "Apesar do estado da nave, você ainda consegue fazer com que ela voe pequenas distâncias através do planeta. Uma vez por sessão você pode mover a nave para outra localização. A nave não pode fazer nada além de voar."
-        },
-        {
-            "nome": "Redirecionar energia",
-            "descricao": "Os sistemas da nave estão desligados ou avariados, mas você consegue redirecionar energia ou fazer reparos para usá-los. Uma vez por sessão, marque estresse para utilizar um dos subsistemas desativados da nave."
+            "nome": "Ataque Neurológico",
+            "descricao": "Marque Estresse para que um alvo sofra uma Condição Moderada apropriada (tontura, visão turva, espasmos ou lentidão)."
         }
     ],
 
     "equipamentos": [
         {
-            "nome": "Pad",
+            "nome": "MediPad",
             "custo": { "tipo": "fixo", "valor": 1 }
         },
         {
@@ -83,7 +75,7 @@
             "custo": { "tipo": "alternativo", "valores": [1, 2] }
         },
         {
-            "nome": "Scanner Tecnoestrutural",
+            "nome": "Respirador Multicamadas",
             "custo": { "tipo": "fixo", "valor": 1 }
         },
         {
@@ -91,11 +83,11 @@
             "custo": { "tipo": "fixo", "valor": 2 }
         },
         {
-            "nome": "Substrato Tecnomórfico",
+            "nome": "Biofármacos Programáveis",
             "custo": { "tipo": "unidades", "min": 1, "max": 3 }
         },
         {
-            "nome": "Sistema de Estabilização Estrutural",
+            "nome": "Módulo Cirúrgico Autônomo",
             "custo": { "tipo": "fixo", "valor": 3 }
         }
     ]

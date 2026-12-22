@@ -6,48 +6,6 @@
     "excerpt": "Quem sou eu? Habitante da capital do sol, escapei de ser batizado com um nome impronunciável de um jogador alemão da Copa de 1982, ano em que nasci no sertão cearense. Possuo formação e trabalho na área de tecnologia, mas tenho uma queda por escrever. Tenho síndrome de pato, faço…"
   },
   {
-    "title": "Arquétipos",
-    "url": "/pages/arquetipos/",
-    "date": "2025-09-28",
-    "excerpt": "Os Arquétipos são a base de todo personagem em Sob um Céu Estranho. Cada um representa um tipo de figura recorrente nas histórias — o gênio que desvenda segredos proibidos, o guerreiro que enfrenta o impossível, o espião que vive entre sombras, o piloto que desafia os céus. Eles …"
-  },
-  {
-    "title": "Aspectos",
-    "url": "/pages/aspectos/",
-    "date": "2025-10-01",
-    "excerpt": "Aspectos representam facetas de personagens, partes de arquétipos que, individualmente ou combinadas, conseguem criar personagens que representam conceitos comuns na ficção. Os aspectos têm um custo que varia entre ● e ● ● ● e podem ser escolhidos usando os pontos de construção d…"
-  },
-  {
-    "title": "Básico",
-    "url": "/pages/basico/",
-    "date": "2025-09-28",
-    "excerpt": "Básico O que voce precisa pra jogar Jogadores: Você precisa de uma pessoa para assumir o papel de narrador e alguns jogadores, entre três e cinco geralmente é um bom numero. Dados: Você vai precisar de pelo menos 3 dados comuns de 6 faces. Cartilhas: Cada jogador precisa de um lu…"
-  },
-  {
-    "title": "Criação de Personagem",
-    "url": "/pages/criacao-personagem/",
-    "date": null,
-    "excerpt": "O primeiro passo para criar um personagem é imaginar como você quer que ele seja. A partir dai, determinar as características de jogo que são mais adequadas a representa-lo. A sequencia abaixo é a mais indicada para compor um personagem, mas você pode escolher as características …"
-  },
-  {
-    "title": "Fraquezas",
-    "url": "/pages/fraquezas/",
-    "date": "2025-09-26",
-    "excerpt": "Fraquezas são problemas ou debilidades que um personagem pode possuir que o levam a se comportar de uma certa maneira ou afetam suas ações em certas circunstâncias. Fraquezas são opcionais e podem ser adquiridas, substituídas ou removidas em qualquer momento do jogo, mesmo após a…"
-  },
-  {
-    "title": "Habilidades Estranhas",
-    "url": "/pages/habilidades/",
-    "date": "2018-07-10",
-    "excerpt": "Habilidades estranhas são usadas para representar características exóticas que seres humanos comuns não possuem. Elas são dividias em dois tipos: Psiquismo e Fisiologia exoteca. Todas as habilidades estranhas custam ●● e, assim como Arquétipos, apenas um personagem pode ter cada …"
-  },
-  {
-    "title": "Introdução",
-    "url": "/pages/introducao/",
-    "date": "2025-11-07",
-    "excerpt": "Aviso Esse jogo é um trabalho em progresso e, portanto, está incompleto, além de possuir incongruências e sofrer mudanças e atualizações constantes. Quaisquer opiniões, sugestão e criticas construtivas são bem vindas. **Ultima Atualização**: 12/05/2026 (Atualização de todos os ar…"
-  },
-  {
     "title": "Básico",
     "url": "/pages/mono-basico/",
     "date": "2025-09-28",
@@ -60,22 +18,16 @@
     "excerpt": "Introdução Olá, bem vindo ao SRD do Monocerus. O objetivo do Monocerus é ser um framework modular e open source de regras para jogos de RPG. Muito inglês numa frase só? Calma, eu explico. Vamos por partes. Um SRD (System Reference Document, ou documento de referência de sistema) …"
   },
   {
-    "title": "Motivações",
-    "url": "/pages/motivacoes/",
-    "date": "2025-09-26",
-    "excerpt": "A motivação de um personagem é o impulso interno que o leva a agir de determinadas maneiras e a tomar decisões específicas ao longo de uma história, sendo fundamental para dar profundidade e realismo aos personagens, tornando-os mais críveis e identificáveis. A motivação pode ser…"
-  },
-  {
-    "title": "Passados",
-    "url": "/pages/passados/",
-    "date": "2025-11-07",
-    "excerpt": "O passado descreve como o personagem vivia antes ser o que é hoje, escolha um escreva alguns detalhes extras que o deixam mais pessoal e específico. Você era um pilantra? Que tipo? batedor de carteiras? Golpista digital? Matador de cartel?. Porque você mudou? O que te fez se torn…"
-  },
-  {
     "title": "Projetinhos",
     "url": "/pages/projects/",
     "date": null,
     "excerpt": "Comecei o trabalho em um gerador conceitual narrativo de personagem para RPG. Se quiser dar um olhada é só clicar no link aqui . Se você usa Linux, talvez queira dar uma olhada no meu rolador dados, o Poliedros ."
+  },
+  {
+    "title": "Sob um céu estranho",
+    "url": "/pages/suce-livro/",
+    "date": "2026-12-22",
+    "excerpt": "01 - Introdução Sob um Céu Estranho é um RPG ( Role-Playing Game ). Um RPG ( role-playing game ) é um jogo colaborativo de narrativa e resolução de problemas no qual os participantes constroem uma história em conjunto por meio da imaginação, da conversa e de um conjunto de regras…"
   },
   {
     "title": "Vinte anos depois",
